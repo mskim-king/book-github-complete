@@ -13,3 +13,8 @@
   - [02-2. 🟡 Pull Request: 올리고, 읽고, 합치기](pages/02-2-pr.md)
   - [02-3. 🟡 충돌이 났을 때: 증상별로 풀어 보기](pages/02-3-conflict.md)
   - [02-4. 🟡 실수 되돌리기: 파일·커밋·비밀 키 사고 대응](pages/02-4-undo.md)
+- [03. 협업과 프로젝트 관리](pages/03-collab.md)
+  - [03-1. 🟡 이슈와 프로젝트 보드로 할 일 관리하기](pages/03-1-issues.md)
+  - [03-2. 🟡 리뷰 주고받기: 코멘트와 승인](pages/03-2-review.md)
+  - [03-3. 🟡 브랜치 보호: main을 실수에서 지키는 설정](pages/03-3-protection.md)
+  - [03-4. 🟡 README·라이선스·기여 안내 갖추기](pages/03-4-readme.md)
