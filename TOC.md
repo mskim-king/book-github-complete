@@ -36,3 +36,8 @@
   - [07-1. 🟡 Dependabot과 보안 알림 읽는 법](pages/07-1-dependabot.md)
   - [07-2. 🔴 비밀 정보 점검 체크리스트](pages/07-2-secrets-check.md)
   - [07-3. 🔴 권한과 접근 관리: 공개 범위와 협업자](pages/07-3-access.md)
+- [08. 별 많은 저장소 활용법](pages/08-repos.md)
+  - [08-1. 🟡 별 수 읽는 법과 고르는 기준](pages/08-1-stars.md)
+  - [08-2. 🟡 활용별 저장소 소개(직접 조회한 값, 날짜 표시)](pages/08-2-by-use.md)
+  - [08-3. 🟡 저장소 활용 방법: 읽기→시험→포크→PR](pages/08-3-howto.md)
+  - [08-4. 🔴 가져오기 전 점검표: 출처·라이선스·보내는 데이터](pages/08-4-checklist.md)
