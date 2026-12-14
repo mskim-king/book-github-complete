@@ -23,3 +23,7 @@
   - [04-2. 🟡 첫 워크플로 만들기: 파일 하나로 시작](pages/04-2-first.md)
   - [04-3. 🔴 자주 쓰는 자동화: 테스트·문서 검사·배포](pages/04-3-recipes.md)
   - [04-4. 🔴 비밀 정보 다루기: Secrets와 안전한 사용 원칙](pages/04-4-secrets.md)
+- [05. 개발 환경과 배포](pages/05-env.md)
+  - [05-1. 🟡 Codespaces: 설치 없이 브라우저에서 개발하기](pages/05-1-codespaces.md)
+  - [05-2. 🟡 Pages: 정적 사이트 배포하기](pages/05-2-pages.md)
+  - [05-3. 🟡 비용과 한도 확인하는 법](pages/05-3-cost.md)
