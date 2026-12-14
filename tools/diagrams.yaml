@@ -7,3 +7,239 @@ theme:
   style: fun
 
 diagrams:
+  # ───────────── 00부 ─────────────
+  - file: p00-1-comic-promise.png
+    kicker: 00-1 · 이 책의 약속
+    layout: comic
+    columns: 2
+    title: 이 책은 *이렇게 약속*합니다 — 4컷
+    subtitle: 책을 펼친 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📘 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '깃허브 설명은 *금방 바뀐다*던데 믿어도 되나요?'}
+      caption: 걱정
+    - color: amber
+      scene: 📅 🔎
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '그래서 페이지마다 *확인한 날짜*를 적어 둬요.'}
+      caption: 날짜 표시
+    - color: cyan
+      scene: 📑 ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*공식 문서*에서 읽은 것만 쓰고 출처를 남겨요.'}
+      caption: 출처
+    - color: emerald
+      scene: 🔑 🚫
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '책 속의 키는 *전부 가짜*, 진짜 비밀은 안 붙여 넣기!'}
+      caption: 비밀은 가짜
+  - file: p00-1-cards-levels.png
+    kicker: 00-1 · 난이도와 코너
+    layout: cards
+    columns: 3
+    title: 난이도 *세 가지*, 코너 *세 가지*
+    subtitle: 제목 앞의 색깔과 장마다 나오는 코너
+    cards:
+      - { icon: "🟢", title: 초급, desc: "처음이어도\n*따라 하면* 됩니다", ex: "1·2부", color: emerald }
+      - { icon: "🟡", title: 중급, desc: "자동화와 협업으로\n*넓혀* 갑니다", ex: "3~6부", color: amber }
+      - { icon: "🔴", title: 고급, desc: "운영·보안·설계를\n다룹니다", ex: "7부 이후", color: pink }
+      - { icon: "👣", title: 따라 하기, desc: "순서대로\n*직접 해 봅니다*", ex: "모든 페이지", color: cyan }
+      - { icon: "🆘", title: 막힐 때, desc: "자주 막히는 곳과\n*해결 방법*", ex: "모든 페이지", color: violet }
+      - { icon: "➡️", title: 다음 단계로, desc: "다음에 읽을 곳\n안내", ex: "모든 페이지", color: indigo }
+    note: "색깔은 *읽는 사람*이 아니라 *내용의 난이도*입니다"
+  - file: p00-2-comic-readers.png
+    kicker: 00-2 · 독자별 활용법
+    layout: comic
+    columns: 2
+    title: 나는 *어디부터* 읽을까 — 4컷
+    subtitle: 목차 앞의 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📚 😵
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '목차가 *길어요*. 다 읽어야 하나요?'}
+      caption: 긴 목차
+    - color: amber
+      scene: 🧭 🗺️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '아니요. *내 상황*에 맞는 길만 따라가요.'}
+      caption: 나만의 길
+    - color: cyan
+      scene: 👥 ⚙️ 🤖
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '팀 작업, 자동화, AI… *목적별 첫 길*이 있어요.'}
+      caption: 유형별 길
+    - color: emerald
+      scene: 🔒 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '그래도 *보안(7부)* 은 꼭 훑어볼게요!'}
+      caption: 보안은 공통
+  - file: p00-2-cards-readers.png
+    kicker: 00-2 · 독자 유형
+    layout: cards
+    columns: 3
+    title: 독자 *다섯 유형*과 첫 길
+    subtitle: 내 상황과 가까운 카드를 고릅니다
+    cards:
+      - { icon: "🌱", title: 완전 처음, desc: "계정도 없다\n*1부부터*", ex: "1 → 2부", color: emerald }
+      - { icon: "👥", title: 팀 프로젝트, desc: "같이 작업해야 한다", ex: "2 → 3부", color: violet }
+      - { icon: "📝", title: 문서 관리, desc: "글을\n*버전 관리*하고 싶다", ex: "1 → 2부", color: cyan }
+      - { icon: "⚙️", title: 자동화, desc: "반복 작업을\n*알아서* 돌리고 싶다", ex: "1 → 4부", color: amber }
+      - { icon: "🤖", title: AI와 함께, desc: "Copilot·클로드를\n쓰고 싶다", ex: "1 → 6부", color: pink }
+    note: "유형이 겹치면 *더 앞쪽 부*에서 시작합니다"
+  # ───────────── 01부 ─────────────
+  - file: p01-1-comic-what.png
+    kicker: 01-1 · Git과 GitHub
+    layout: comic
+    columns: 2
+    title: 내 컴퓨터와 인터넷, *둘은 다릅니다* — 4컷
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🤔 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*Git*이랑 *GitHub*가 같은 건가요?'}
+      caption: 헷갈림
+    - color: amber
+      scene: 💻 📒
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*Git*은 내 컴퓨터에서 변경을 *기록*하는 도구예요.'}
+      caption: Git
+    - color: cyan
+      scene: ☁️ 👥
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*GitHub*는 그 기록을 인터넷에 두고 *함께* 보는 곳이에요.'}
+      caption: GitHub
+    - color: emerald
+      scene: 🔁 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '내 컴퓨터에서 *작업*, 인터넷에 *올려서* 나눈다!'}
+      caption: 정리
+  - file: p01-1-cards-diff.png
+    kicker: 01-1 · 역할 비교
+    layout: cards
+    columns: 2
+    title: "*Git*과 *GitHub*의 역할"
+    subtitle: 어디에서 무엇을 하는지 한눈에
+    cards:
+      - { icon: "💻", title: Git, desc: "내 컴퓨터에서\n*변경을 기록*하는 도구", ex: "커밋·브랜치", color: amber }
+      - { icon: "☁️", title: GitHub, desc: "Git 저장소를 *인터넷*에 두고\n협업 기능을 더한 곳", ex: "이슈·PR·자동화", color: violet }
+    note: "공식 문서의 설명을 *요약*한 것입니다"
+  - file: p01-2-comic-repo.png
+    kicker: 01-2 · 첫 저장소
+    layout: comic
+    columns: 2
+    title: 가입하고 *저장소* 만들기 — 4컷
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📝 📧
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '먼저 *계정*을 만들고 이메일을 인증해요.'}
+      caption: 가입
+    - color: amber
+      scene: 🔐 ✅
+      bubbles:
+      - {who: 🤖, side: right, text: '*2단계 인증*을 켜 두면 더 안전합니다.'}
+      caption: 2FA
+    - color: cyan
+      scene: 📁 ➕
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*New repository*로 저장소를 만들게요.'}
+      caption: 저장소 만들기
+    - color: emerald
+      scene: 🔒 📄
+      bubbles:
+      - {who: 🤖, side: right, text: '연습은 *Private*으로, README도 함께요.'}
+      caption: Private + README
+  - file: p01-2-flow-create.png
+    kicker: 01-2 · 저장소 만드는 순서
+    layout: flow
+    title: 저장소는 *이 순서*로 만듭니다
+    subtitle: 공식 빠른 시작 문서의 순서
+    steps:
+      - { icon: "➕", title: 새 저장소, desc: "*New repository*\n누르기", color: violet, ex: "github.com/new" }
+      - { icon: "🏷️", title: 이름 짓기, desc: "저장소 *이름*\n입력", color: amber, ex: "my-first-repo" }
+      - { icon: "🔒", title: 공개 범위, desc: "*Public* 또는\n*Private*", color: cyan, ex: "Private" }
+      - { icon: "📄", title: README, desc: "*Add a README*\n켜기", color: pink, ex: "켜기" }
+      - { icon: "✅", title: 만들기, desc: "*Create*\n누르기", color: emerald, ex: "완료" }
+    note: "연습은 *Private*, 공개해도 되는 내용만 *Public*"
+  - file: p01-3-comic-connect.png
+    kicker: 01-3 · 내 컴퓨터와 연결
+    layout: comic
+    columns: 2
+    title: 내 컴퓨터를 *연결*하기 — 4컷
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🏷️ ✉️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '먼저 Git에 *이름과 이메일*을 알려 줘요.'}
+      caption: 이름 설정
+    - color: amber
+      scene: 🔑 🚫
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*계정 비밀번호*로는 이제 인증이 안 돼요.'}
+      caption: 비밀번호 X
+    - color: cyan
+      scene: ⌨️ 🌐
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*gh auth login*으로 브라우저에서 로그인해요.'}
+      caption: 쉬운 로그인
+    - color: emerald
+      scene: 🔗 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*origin*이라는 이름으로 원격이 연결됐어요!'}
+      caption: 연결 완료
+  - file: p01-3-flow-auth.png
+    kicker: 01-3 · 인증 방법 고르기
+    layout: flow
+    title: "*인증 방법*을 고르는 순서"
+    subtitle: 처음이라면 HTTPS 쪽이 쉽습니다
+    steps:
+      - { icon: "🏷️", title: 이름 설정, desc: "*user.name*\n*user.email*", color: violet, ex: "git config" }
+      - { icon: "🌐", title: 방법 고르기, desc: "*HTTPS* 또는\n*SSH*", color: amber, ex: "처음엔 HTTPS" }
+      - { icon: "⌨️", title: 로그인, desc: "*gh auth login*\n따라 하기", color: cyan, ex: "HTTPS · Y" }
+      - { icon: "🔗", title: 원격 연결, desc: "*origin* 주소\n확인", color: emerald, ex: "git remote -v" }
+    note: "토큰·비밀번호를 *채팅이나 문서에 붙여 넣지 않습니다*"
+  - file: p01-4-comic-push.png
+    kicker: 01-4 · 첫 커밋과 푸시
+    layout: comic
+    columns: 2
+    title: 저장하고, 올리고, *확인*하기 — 4컷
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📄 👀
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*git status*로 먼저 상태를 봐요.'}
+      caption: 상태 보기
+    - color: amber
+      scene: 📥 📝
+      bubbles:
+      - {who: 🤖, side: right, text: '*add*로 담고 *commit*으로 기록합니다.'}
+      caption: 담고 기록
+    - color: cyan
+      scene: ⬆️ ☁️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*push*로 인터넷 저장소에 올려요.'}
+      caption: 올리기
+    - color: emerald
+      scene: 🌐 ✅
+      bubbles:
+      - {who: 🤖, side: right, text: '웹에서 *새 커밋*이 보이면 성공입니다!'}
+      caption: 확인
+  - file: p01-4-flow-push.png
+    kicker: 01-4 · 한 바퀴
+    layout: flow
+    title: "*add → commit → push* 한 바퀴"
+    subtitle: 올리기 전에 항상 상태를 확인합니다
+    steps:
+      - { icon: "👀", title: 상태 보기, desc: "*git status*", color: violet, ex: "바뀐 파일 확인" }
+      - { icon: "📥", title: 담기, desc: "*git add*\n파일", color: amber, ex: "README.md" }
+      - { icon: "📝", title: 기록, desc: "*git commit*\n-m 메시지", color: cyan, ex: "Add README" }
+      - { icon: "⬆️", title: 올리기, desc: "*git push*", color: pink, ex: "origin main" }
+      - { icon: "✅", title: 확인, desc: "웹에서\n*커밋* 보기", color: emerald, ex: "github.com" }
+    note: "푸시가 안 되면 *인증*과 *원격 주소*부터 확인합니다"
