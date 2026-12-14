@@ -32,3 +32,7 @@
   - [06-2. 🟡 클로드로 커밋·PR 만들기: 말로 맡기고 직접 검토하기](pages/06-2-claude.md)
   - [06-3. 🔴 AI가 만든 변경 확인하기: diff·테스트·리뷰](pages/06-3-verify.md)
   - [06-4. 🔴 팀 규칙: 어디까지 맡기고 어디부터 사람이 할까](pages/06-4-rules.md)
+- [07. 보안과 운영](pages/07-security.md)
+  - [07-1. 🟡 Dependabot과 보안 알림 읽는 법](pages/07-1-dependabot.md)
+  - [07-2. 🔴 비밀 정보 점검 체크리스트](pages/07-2-secrets-check.md)
+  - [07-3. 🔴 권한과 접근 관리: 공개 범위와 협업자](pages/07-3-access.md)

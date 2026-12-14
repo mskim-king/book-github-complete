@@ -1032,3 +1032,142 @@ diagrams:
       - { icon: "⚠️", title: 조심, desc: "*설정·의존성*\n업데이트", ex: "diff·테스트 확인", color: amber }
       - { icon: "🙋", title: 사람이 직접, desc: "*병합·삭제·강제 푸시*\n비밀·결제", ex: "규칙에 적기", color: pink }
     note: "*시스템으로 막을 수 있는 것*은 보호 규칙으로 막습니다"
+  # ───────────── 07부 ─────────────
+  - file: p07-1-comic-dependabot.png
+    kicker: 07-1 · Dependabot
+    layout: comic
+    columns: 2
+    title: "알림이 오면 *읽고* 고치기 — 4컷"
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📦 ⚠️
+      bubbles:
+      - {who: 🤖, side: right, text: '쓰는 패키지에 *취약점*이 알려졌어요.'}
+      caption: 알림
+    - color: amber
+      scene: 🔎 📋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*심각도*와 고친 버전을 확인할게요.'}
+      caption: 알림 읽기
+    - color: cyan
+      scene: 🔀 🤖
+      bubbles:
+      - {who: 🤖, side: right, text: '고친 버전으로 올리는 *PR*을 열었어요.'}
+      caption: 자동 PR
+    - color: emerald
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*테스트*를 확인하고 병합할게요!'}
+      caption: 확인 후 병합
+  - file: p07-1-cards-alert.png
+    kicker: 07-1 · 알림에 들어 있는 것
+    layout: cards
+    columns: 3
+    title: "Dependabot *알림*에 들어 있는 것"
+    subtitle: 공식 문서의 설명을 요약했습니다
+    cards:
+      - { icon: "📄", title: 영향받는 파일, desc: "어느 파일의\n*어떤 패키지*인가", ex: "manifest", color: violet }
+      - { icon: "🚨", title: 심각도, desc: "취약점이\n*얼마나 위험*한가", ex: "severity", color: pink }
+      - { icon: "🛠️", title: 고쳐진 버전, desc: "올리면 *해결*되는\n버전(없을 수도)", ex: "fixed version", color: emerald }
+    note: "우선순위는 *심각도·EPSS·범위* 등을 함께 봅니다"
+  - file: p07-1-flow-handle.png
+    kicker: 07-1 · 알림 처리 흐름
+    layout: flow
+    title: "알림은 *이 순서*로 처리합니다"
+    subtitle: 읽기 → 판단 → 고치기 → 확인
+    steps:
+      - { icon: "🔔", title: 알림 확인, desc: "*Security* 탭에서\n알림 열기", color: violet, ex: "alert" }
+      - { icon: "⚖️", title: 판단, desc: "*심각도·범위*\n살피기", color: amber, ex: "우선순위" }
+      - { icon: "🔀", title: PR 열기, desc: "*고친 버전*으로\n올리는 PR", color: cyan, ex: "Dependabot PR" }
+      - { icon: "🧪", title: 확인·병합, desc: "*diff·테스트*\n확인 후 병합", color: emerald, ex: "06-3" }
+    note: "고쳐진 버전이 *없을 때*는 사람이 판단합니다"
+  - file: p07-2-comic-secrets.png
+    kicker: 07-2 · 비밀 정보 점검
+    layout: comic
+    columns: 2
+    title: "올리기 *전에* 막기 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🔑 ⬆️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '앗, *키가 든 파일*을 푸시했어요!'}
+      caption: 사고
+    - color: amber
+      scene: 🚫 🛡️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*푸시 보호*가 있으면 올라가기 전에 막아요.'}
+      caption: 푸시 보호
+    - color: cyan
+      scene: 🔄 🗑️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '이미 올라갔다면 *폐기·교체*가 먼저예요.'}
+      caption: 폐기 먼저
+    - color: emerald
+      scene: 📝 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*.gitignore*에 .env도 적어 둘게요.'}
+      caption: 예방
+  - file: p07-2-cards-lines.png
+    kicker: 07-2 · 두 가지 방어선
+    layout: cards
+    columns: 2
+    title: "비밀을 지키는 *두 방어선*"
+    subtitle: 공식 문서의 설명을 요약했습니다
+    cards:
+      - { icon: "🚧", title: 푸시 보호, desc: "*푸시하는 순간* 막고\n이유를 알려 줌", ex: "올라가기 전", color: violet }
+      - { icon: "🔍", title: 시크릿 스캐닝, desc: "*전체 기록*을 검사해\n알림을 만듦", ex: "올라간 뒤", color: amber }
+    note: "알림이 오면 *폐기·교체*가 첫 단계입니다"
+  - file: p07-2-flow-check.png
+    kicker: 07-2 · 올리기 전 점검
+    layout: flow
+    title: "올리기 *전* 점검 순서"
+    subtitle: 이 책의 체크리스트
+    steps:
+      - { icon: "📄", title: 파일 훑기, desc: "*키·토큰*이\n없는지 확인", color: violet, ex: "grep" }
+      - { icon: "🙈", title: .gitignore, desc: "*.env* 같은 파일\n제외", color: amber, ex: ".env" }
+      - { icon: "👀", title: git status, desc: "*올라갈 파일*\n목록 확인", color: cyan, ex: "git status" }
+      - { icon: "🚧", title: 보호 켜기, desc: "*푸시 보호*·스캐닝\n상태 확인", color: emerald, ex: "보안 설정" }
+    note: "노출됐다면 *폐기·교체*를 먼저 합니다"
+  - file: p07-3-comic-access.png
+    kicker: 07-3 · 권한과 접근 관리
+    layout: comic
+    columns: 2
+    title: "*필요한 만큼만* 열어 주기 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 👥 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '팀원에게 *어떤 권한*을 줄까요?'}
+      caption: 질문
+    - color: amber
+      scene: 🪜 🔑
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*낮은 역할*부터 시작하고 필요할 때 올려요.'}
+      caption: 최소 권한
+    - color: cyan
+      scene: ✍️ 🔒
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*쓰기 권한*이면 시크릿도 읽을 수 있어요.'}
+      caption: 쓰기=시크릿
+    - color: emerald
+      scene: 🧹 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '안 쓰는 협업자는 *정리*할게요!'}
+      caption: 정리
+  - file: p07-3-cards-roles.png
+    kicker: 07-3 · 조직 저장소 역할
+    layout: cards
+    columns: 3
+    title: "조직 저장소의 *역할 여섯*"
+    subtitle: 낮은 권한에서 높은 권한 순서
+    cards:
+      - { icon: "👁️", title: Read, desc: "*보고 논의*만\n하는 사람", ex: "가장 낮음", color: cyan }
+      - { icon: "🏷️", title: Triage, desc: "쓰기 없이 *이슈·PR*\n관리", ex: "정리 담당", color: violet }
+      - { icon: "🧹", title: Moderate, desc: "*이슈·토론* 중재\nPR 관리", ex: "중재 담당", color: amber }
+      - { icon: "✍️", title: Write, desc: "*직접 푸시*하는\n기여자", ex: "시크릿 읽기 가능", color: pink }
+      - { icon: "🧰", title: Maintain, desc: "*민감한 작업 없이*\n저장소 관리", ex: "프로젝트 관리자", color: indigo }
+      - { icon: "👑", title: Admin, desc: "*보안·삭제* 등\n전체 권한", ex: "가장 높음", color: emerald }
+    note: "*필요한 만큼만* 줍니다"
