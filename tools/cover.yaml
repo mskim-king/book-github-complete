@@ -1,0 +1,18 @@
+# 표지 설정 — 수정 후 python tools/build_cover.py
+vol: 8
+series: ""
+title: "깃허브 사용법 *총정리*|Actions·Copilot까지"
+title_size: 92
+primary: violet
+secondary: amber
+icons: ["🔀", "⚙️", "🤖"]
+keywords: [저장소, Pull Request, Actions, Codespaces, Copilot, 보안]
+author: ""
+
+style: fun
+bg: "#F3EEFF"
+hook: "커밋부터 자동화·AI 협업까지, 한 권으로"
+hero: "🔀"
+bubble: "기본부터|자동화까지|같이 해요!"
+stickers: ["🌿", "⚙️", "🔒", "🤖"]
+burst: "초급→고급|한 권으로"

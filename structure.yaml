@@ -1,0 +1,119 @@
+# 「깃허브 사용법 총정리: 기본 명령부터 Actions·Copilot·Codespaces까지」 구조 정의 — 이 파일을 고치고 python generate.py 실행
+# 번호 규칙: 위키독스 번호는 '부-순번'(예: 02-2)입니다. 난이도 표시: 🟢 초급 · 🟡 중급 · 🔴 고급 (페이지 제목 앞)
+book:
+  title: "깃허브 사용법 총정리: 기본 명령부터 Actions·Copilot·Codespaces까지"
+  subtitle: "저장소·PR 기본기에서 자동화·AI 협업·보안까지, 한 권으로"
+  author: 저자명
+  audience: 깃허브를 처음 쓰는 사람, 팀 프로젝트에서 협업하려는 학생과 신입, 문서·원고를 버전 관리하려는 비전공자, Actions·Copilot 같은 자동화와 AI 기능까지 쓰고 싶은 사람
+  description: >
+    Git과 GitHub의 차이부터 저장소·브랜치·Pull Request 기본기, 이슈와 리뷰 같은 협업,
+    GitHub Actions 자동화, Codespaces·Pages, Copilot과 클로드 같은 AI와 함께 쓰는 법,
+    Dependabot과 비밀 정보 관리까지 단계별로 익힙니다. 별이 많은 저장소를 활용별로 소개하고
+    안전하게 가져다 쓰는 방법, 막힐 때 찾아보는 치트시트와 막힘 사전도 함께 담았습니다.
+  review_days: 45          # 기능·요금·화면이 빠르게 바뀌므로 짧게 확인
+  show_drafts: false
+
+chapters:
+  - id: "00"
+    slug: guide
+    title: 이 책 활용법
+    summary: 이 책의 약속, 독자 유형별 읽는 순서, 난이도 표시와 장마다 나오는 세 코너를 안내합니다.
+    pages:
+      - { slug: promise, title: "이 책의 약속과 읽는 법: 난이도 표시·세 코너", tags: [안내] }
+      - { slug: readers, title: "독자별 활용법: 나는 어디부터 읽을까", tags: [안내] }
+
+  - id: "01"
+    slug: start
+    title: 깃허브 시작하기
+    summary: Git과 GitHub의 차이를 알고, 가입하고 첫 저장소를 만들어 첫 커밋과 푸시까지 해 봅니다.
+    pages:
+      - { slug: what, title: "🟢 Git과 GitHub의 차이: 내 컴퓨터와 인터넷", tags: [기초, GitHub] }
+      - { slug: repo, title: "🟢 가입하고 첫 저장소 만들기: Public과 Private", tags: [기초, 저장소] }
+      - { slug: connect, title: "🟢 내 컴퓨터와 연결하기: 로그인과 인증", tags: [기초, 인증] }
+      - { slug: push, title: "🟢 첫 커밋과 푸시: 저장하고, 올리고, 확인하기", tags: [기초, 실습] }
+
+  - id: "02"
+    slug: flow
+    title: 기본 작업 흐름
+    summary: 브랜치로 안전하게 작업하고, Pull Request로 합치고, 충돌과 실수를 처리하는 법을 익힙니다.
+    pages:
+      - { slug: branch, title: "🟢 브랜치: 안전하게 따로 작업하기", tags: [기본기, 브랜치] }
+      - { slug: pr, title: "🟡 Pull Request: 올리고, 읽고, 합치기", tags: [기본기, PR] }
+      - { slug: conflict, title: "🟡 충돌이 났을 때: 증상별로 풀어 보기", tags: [기본기, 충돌] }
+      - { slug: undo, title: "🟡 실수 되돌리기: 파일·커밋·비밀 키 사고 대응", tags: [기본기, 복구] }
+
+  - id: "03"
+    slug: collab
+    title: 협업과 프로젝트 관리
+    summary: 이슈와 프로젝트 보드로 할 일을 관리하고, 리뷰와 브랜치 보호로 팀 작업을 안전하게 만듭니다.
+    pages:
+      - { slug: issues, title: "🟡 이슈와 프로젝트 보드로 할 일 관리하기", tags: [협업, 이슈] }
+      - { slug: review, title: "🟡 리뷰 주고받기: 코멘트와 승인", tags: [협업, 리뷰] }
+      - { slug: protection, title: "🟡 브랜치 보호: main을 실수에서 지키는 설정", tags: [협업, 보호] }
+      - { slug: readme, title: "🟡 README·라이선스·기여 안내 갖추기", tags: [협업, 문서] }
+
+  - id: "04"
+    slug: actions
+    title: "자동화: Actions"
+    summary: 올리면 알아서 검사하고 배포하는 GitHub Actions를 첫 워크플로부터 비밀 정보 관리까지 익힙니다.
+    pages:
+      - { slug: what, title: "🟡 Actions가 하는 일: 올리면 알아서 검사하기", tags: [Actions] }
+      - { slug: first, title: "🟡 첫 워크플로 만들기: 파일 하나로 시작", tags: [Actions, 실습] }
+      - { slug: recipes, title: "🔴 자주 쓰는 자동화: 테스트·문서 검사·배포", tags: [Actions, 레시피] }
+      - { slug: secrets, title: "🔴 비밀 정보 다루기: Secrets와 안전한 사용 원칙", tags: [Actions, 보안] }
+
+  - id: "05"
+    slug: env
+    title: 개발 환경과 배포
+    summary: 설치 없이 브라우저에서 개발하는 Codespaces와 정적 사이트를 배포하는 Pages, 비용과 한도 확인법을 다룹니다.
+    pages:
+      - { slug: codespaces, title: "🟡 Codespaces: 설치 없이 브라우저에서 개발하기", tags: [환경, Codespaces] }
+      - { slug: pages, title: "🟡 Pages: 정적 사이트 배포하기", tags: [환경, Pages] }
+      - { slug: cost, title: "🟡 비용과 한도 확인하는 법", tags: [환경, 비용] }
+
+  - id: "06"
+    slug: ai
+    title: AI와 함께 쓰기
+    summary: Copilot과 클로드 같은 AI에게 커밋·PR·리뷰를 맡기되, 직접 검토하는 방법과 팀 규칙을 익힙니다.
+    pages:
+      - { slug: copilot, title: "🟡 Copilot이 도와주는 일과 한계", tags: [AI, Copilot] }
+      - { slug: claude, title: "🟡 클로드로 커밋·PR 만들기: 말로 맡기고 직접 검토하기", tags: [AI, 클로드] }
+      - { slug: verify, title: "🔴 AI가 만든 변경 확인하기: diff·테스트·리뷰", tags: [AI, 검증] }
+      - { slug: rules, title: "🔴 팀 규칙: 어디까지 맡기고 어디부터 사람이 할까", tags: [AI, 팀] }
+
+  - id: "07"
+    slug: security
+    title: 보안과 운영
+    summary: Dependabot과 보안 알림을 읽고, 비밀 정보와 접근 권한을 점검하는 법을 익힙니다.
+    pages:
+      - { slug: dependabot, title: "🟡 Dependabot과 보안 알림 읽는 법", tags: [보안] }
+      - { slug: secrets-check, title: "🔴 비밀 정보 점검 체크리스트", tags: [보안, 점검] }
+      - { slug: access, title: "🔴 권한과 접근 관리: 공개 범위와 협업자", tags: [보안, 권한] }
+
+  - id: "08"
+    slug: repos
+    title: 별 많은 저장소 활용법
+    summary: 별이 많은 저장소를 활용별로 소개하고, 가져오기 전에 확인할 것과 안전하게 써 보는 순서를 익힙니다.
+    pages:
+      - { slug: stars, title: "🟡 별 수 읽는 법과 고르는 기준", tags: [저장소, 선택] }
+      - { slug: by-use, title: "🟡 활용별 저장소 소개(직접 조회한 값, 날짜 표시)", tags: [저장소, 목록] }
+      - { slug: howto, title: "🟡 저장소 활용 방법: 읽기→시험→포크→PR", tags: [저장소, 실습] }
+      - { slug: checklist, title: "🔴 가져오기 전 점검표: 출처·라이선스·보내는 데이터", tags: [저장소, 보안] }
+
+  - id: "09"
+    slug: trends
+    title: 최신 동향
+    summary: 빠르게 바뀌는 GitHub 기능·요금·한도·인기 저장소 변화를 직접 확인한 것만 날짜와 함께 기록합니다.
+    pages:
+      - { slug: updates, title: "기능·요금·한도·인기 저장소 업데이트 노트", tags: [동향] }
+
+  - id: "90"
+    slug: appendix
+    title: 부록
+    summary: 다시 찾아오는 곳. 치트시트, 막힘 사전, 시작 템플릿, 용어집을 모았습니다.
+    pages:
+      - { slug: cheatsheet, title: "A. 치트시트: Git 명령·GitHub 화면·요청 틀", tags: [부록] }
+      - { slug: stuck-dict, title: "B. 막힘 사전: 증상·오류 → 원인 → 해결", tags: [부록] }
+      - { slug: templates, title: "C. 시작 템플릿 모음: .gitignore·README·워크플로", tags: [부록, 설정] }
+      - { slug: glossary, title: "D. 용어집", tags: [부록] }
+
