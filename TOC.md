@@ -18,3 +18,8 @@
   - [03-2. 🟡 리뷰 주고받기: 코멘트와 승인](pages/03-2-review.md)
   - [03-3. 🟡 브랜치 보호: main을 실수에서 지키는 설정](pages/03-3-protection.md)
   - [03-4. 🟡 README·라이선스·기여 안내 갖추기](pages/03-4-readme.md)
+- [04. 자동화: Actions](pages/04-actions.md)
+  - [04-1. 🟡 Actions가 하는 일: 올리면 알아서 검사하기](pages/04-1-what.md)
+  - [04-2. 🟡 첫 워크플로 만들기: 파일 하나로 시작](pages/04-2-first.md)
+  - [04-3. 🔴 자주 쓰는 자동화: 테스트·문서 검사·배포](pages/04-3-recipes.md)
+  - [04-4. 🔴 비밀 정보 다루기: Secrets와 안전한 사용 원칙](pages/04-4-secrets.md)
