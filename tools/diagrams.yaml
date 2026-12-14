@@ -573,3 +573,183 @@ diagrams:
       - { icon: "⚖️", title: LICENSE, desc: "남이 쓸 수 있는\n*조건*", ex: "상단에 이름 표시", color: amber }
       - { icon: "🤝", title: CONTRIBUTING.md, desc: "*기여하는 방법*\n안내", ex: "PR·이슈 때 링크", color: cyan }
     note: "라이선스는 *내가 정할 일*이라 이 책은 추천하지 않습니다"
+  # ───────────── 04부 ─────────────
+  - file: p04-1-comic-what.png
+    kicker: 04-1 · Actions가 하는 일
+    layout: comic
+    columns: 2
+    title: "올리면 *알아서* 검사 — 4컷"
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 😓 🔁
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '올릴 때마다 *손으로* 검사하기 힘들어요.'}
+      caption: 반복 작업
+    - color: amber
+      scene: ⚙️ 📜
+      bubbles:
+      - {who: 🤖, side: right, text: '*YAML 파일* 하나로 자동화할 수 있어요.'}
+      caption: 워크플로
+    - color: cyan
+      scene: ⬆️ 🏃
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '푸시하면 *러너*가 알아서 돌아가네요!'}
+      caption: 자동 실행
+    - color: emerald
+      scene: ✅ 📋
+      bubbles:
+      - {who: 🤖, side: right, text: '결과는 *Actions 탭*에서 확인해요.'}
+      caption: 결과 확인
+  - file: p04-1-cards-parts.png
+    kicker: 04-1 · 구성 요소
+    layout: cards
+    columns: 3
+    title: "Actions의 *구성 요소* 여섯"
+    subtitle: 공식 문서의 설명을 요약했습니다
+    cards:
+      - { icon: "📜", title: 워크플로, desc: "*YAML 파일*로 정의한\n자동화 과정", ex: ".github/workflows", color: violet }
+      - { icon: "⚡", title: 이벤트, desc: "워크플로를 *시작*시키는\n활동", ex: "push·PR·예약", color: amber }
+      - { icon: "🧱", title: 잡, desc: "*같은 러너*에서 도는\n스텝 묶음", ex: "jobs", color: cyan }
+      - { icon: "👣", title: 스텝, desc: "*명령 한 줄* 또는\n액션 하나", ex: "run·uses", color: pink }
+      - { icon: "🧩", title: 액션, desc: "*재사용*할 수 있는\n확장", ex: "actions/checkout", color: emerald }
+      - { icon: "🖥️", title: 러너, desc: "잡을 돌리는\n*가상 머신*", ex: "ubuntu-latest", color: indigo }
+    note: "*이벤트가 오면 잡이 돌고, 스텝이 차례로* 실행됩니다"
+  - file: p04-1-flow-run.png
+    kicker: 04-1 · 실행 흐름
+    layout: flow
+    title: "이벤트에서 *결과*까지"
+    subtitle: Actions가 돌아가는 순서
+    steps:
+      - { icon: "⚡", title: 이벤트, desc: "*푸시·PR* 등\n활동 발생", color: violet, ex: "push" }
+      - { icon: "📜", title: 워크플로, desc: "*YAML*이\n시작됨", ex: "hello.yml", color: amber }
+      - { icon: "🖥️", title: 잡 실행, desc: "*러너*에서\n잡이 돈다", color: cyan, ex: "ubuntu-latest" }
+      - { icon: "👣", title: 스텝, desc: "*차례로*\n실행", color: pink, ex: "run·uses" }
+      - { icon: "✅", title: 결과, desc: "*성공·실패*\n표시", color: emerald, ex: "Actions 탭" }
+    note: "실패하면 *로그의 빨간 줄*부터 읽습니다"
+  - file: p04-2-comic-first.png
+    kicker: 04-2 · 첫 워크플로
+    layout: comic
+    columns: 2
+    title: "파일 *하나*로 시작 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📁 ⚙️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '어디에 *파일*을 만들죠?'}
+      caption: 위치
+    - color: amber
+      scene: 📂 📜
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*.github/workflows* 폴더에 *.yml*로요.'}
+      caption: 폴더와 확장자
+    - color: cyan
+      scene: ⬆️ 🏃
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '푸시하니 *Actions 탭*에 실행이 떴어요!'}
+      caption: 실행 확인
+    - color: emerald
+      scene: 🔍 ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '실패하면 *로그*의 빨간 줄을 읽어요.'}
+      caption: 로그 읽기
+  - file: p04-2-flow-file.png
+    kicker: 04-2 · 줄마다 하는 일
+    layout: flow
+    title: "워크플로 파일의 *네 부분*"
+    subtitle: 언제·무엇을·어디서·어떤 순서로
+    steps:
+      - { icon: "⏰", title: "on", desc: "*언제*\n실행할까", color: violet, ex: "[push]" }
+      - { icon: "🧱", title: jobs, desc: "*무엇*을\n할까", color: amber, ex: "say-hello" }
+      - { icon: "🖥️", title: runs-on, desc: "*어디서*\n돌릴까", color: cyan, ex: "ubuntu-latest" }
+      - { icon: "👣", title: steps, desc: "*어떤 순서*로\n실행할까", color: emerald, ex: "run: echo" }
+    note: "들여쓰기는 *공백*으로, 탭은 쓰지 않습니다"
+  - file: p04-3-comic-recipes.png
+    kicker: 04-3 · 자주 쓰는 자동화
+    layout: comic
+    columns: 2
+    title: "자주 쓰는 자동화 — 4컷"
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🧪 ⬆️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '푸시할 때마다 *테스트*가 돌면 좋겠어요.'}
+      caption: 테스트
+    - color: amber
+      scene: 📂 🎯
+      bubbles:
+      - {who: 🤖, side: right, text: '*paths*로 원하는 폴더만 지켜볼 수 있어요.'}
+      caption: 폴더 조건
+    - color: cyan
+      scene: 📅 📋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*매월 1일*에 점검하고 이슈로 알려요.'}
+      caption: 정기 점검
+    - color: emerald
+      scene: 🔒 🔍
+      bubbles:
+      - {who: 🤖, side: right, text: '남이 만든 액션은 *읽어 보고* 쓰세요.'}
+      caption: 안전하게
+  - file: p04-3-cards-recipes.png
+    kicker: 04-3 · 레시피 세 가지
+    layout: cards
+    columns: 3
+    title: "자동화 *세 가지*"
+    subtitle: 이 책 저장소의 워크플로 기준
+    cards:
+      - { icon: "🧪", title: 코드 검사, desc: "*code/* 바뀔 때\n예제를 실행", ex: "success 기록 있음", color: emerald }
+      - { icon: "🏗️", title: 구조 자동 생성, desc: "*main* 푸시 시\n목차·README 생성", ex: "success 기록 있음", color: violet }
+      - { icon: "📅", title: 갱신 점검, desc: "*매월 1일* 점검 후\n이슈로 알림", ex: "결과는 미확인", color: amber }
+    note: "서드파티 액션은 *내용을 읽고*, 가능하면 *SHA로 고정*합니다"
+  - file: p04-4-comic-secrets.png
+    kicker: 04-4 · 비밀 정보
+    layout: comic
+    columns: 2
+    title: "비밀은 *파일에 적지* 않아요 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🔑 📄
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '키를 *워크플로 파일*에 적어도 되죠?'}
+      caption: 질문
+    - color: amber
+      scene: 🚫 😱
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '안 돼요! *Secrets*에 저장해야 해요.'}
+      caption: 안 돼요
+    - color: cyan
+      scene: 🏷️ 🔗
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '파일에는 *이름*만 적고 값은 숨기는군요.'}
+      caption: 이름만 참조
+    - color: emerald
+      scene: 🔄 ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '노출되면 *교체*가 먼저예요.'}
+      caption: 노출 시 교체
+  - file: p04-4-flow-secret.png
+    kicker: 04-4 · 시크릿 사용 순서
+    layout: flow
+    title: "시크릿은 *이 순서*로 씁니다"
+    subtitle: 값은 저장소 설정에만 둡니다
+    steps:
+      - { icon: "⚙️", title: 설정 열기, desc: "*Settings*의\nSecrets 메뉴", color: violet, ex: "Actions" }
+      - { icon: "➕", title: 저장하기, desc: "*이름과 값*\n입력", color: amber, ex: "MY_API_KEY" }
+      - { icon: "🏷️", title: 이름 참조, desc: "워크플로에\n*이름만* 적기", color: cyan, ex: "secrets.이름" }
+      - { icon: "🔍", title: 로그 확인, desc: "*값이 찍히지*\n않는지 확인", color: emerald, ex: "echo 금지" }
+    note: "*쓰기 권한*이 있으면 시크릿을 읽을 수 있어 권한은 최소로"
+  - file: p04-4-cards-rules.png
+    kicker: 04-4 · 비밀 다루는 원칙
+    layout: cards
+    columns: 2
+    title: "비밀을 다루는 *원칙 넷*"
+    subtitle: 공식 안전 사용 안내를 요약했습니다
+    cards:
+      - { icon: "📝", title: 평문 금지, desc: "*파일에 값*을\n그대로 적지 않음", ex: "이름만 참조", color: pink }
+      - { icon: "🧩", title: 값마다 따로, desc: "JSON·YAML 덩어리로\n*묶지 않음*", ex: "시크릿 여러 개", color: amber }
+      - { icon: "🔑", title: 최소 권한, desc: "*GITHUB_TOKEN* 기본은\n읽기만", ex: "필요할 때만 확대", color: cyan }
+      - { icon: "🔄", title: 노출되면, desc: "*로그 삭제*하고\n시크릿 교체", ex: "rotate", color: emerald }
+    note: "자동으로 *가려지는 것이 보장되지는* 않습니다"
