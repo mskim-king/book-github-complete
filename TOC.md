@@ -8,3 +8,8 @@
   - [01-2. 🟢 가입하고 첫 저장소 만들기: Public과 Private](pages/01-2-repo.md)
   - [01-3. 🟢 내 컴퓨터와 연결하기: 로그인과 인증](pages/01-3-connect.md)
   - [01-4. 🟢 첫 커밋과 푸시: 저장하고, 올리고, 확인하기](pages/01-4-push.md)
+- [02. 기본 작업 흐름](pages/02-flow.md)
+  - [02-1. 🟢 브랜치: 안전하게 따로 작업하기](pages/02-1-branch.md)
+  - [02-2. 🟡 Pull Request: 올리고, 읽고, 합치기](pages/02-2-pr.md)
+  - [02-3. 🟡 충돌이 났을 때: 증상별로 풀어 보기](pages/02-3-conflict.md)
+  - [02-4. 🟡 실수 되돌리기: 파일·커밋·비밀 키 사고 대응](pages/02-4-undo.md)

@@ -243,3 +243,168 @@ diagrams:
       - { icon: "⬆️", title: 올리기, desc: "*git push*", color: pink, ex: "origin main" }
       - { icon: "✅", title: 확인, desc: "웹에서\n*커밋* 보기", color: emerald, ex: "github.com" }
     note: "푸시가 안 되면 *인증*과 *원격 주소*부터 확인합니다"
+  # ───────────── 02부 ─────────────
+  - file: p02-1-comic-branch.png
+    kicker: 02-1 · 브랜치
+    layout: comic
+    columns: 2
+    title: "본줄기는 *그대로*, 따로 작업 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 😰 📄
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*main*을 잘못 고치면 어쩌죠?'}
+      caption: 걱정
+    - color: amber
+      scene: 🌿 ✂️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*브랜치*를 따서 *따로* 작업하면 돼요.'}
+      caption: 브랜치 만들기
+    - color: cyan
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*실험*해도 main은 *그대로*네요!'}
+      caption: 안전한 실험
+    - color: emerald
+      scene: 🏷️ 📝
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '이름은 *feature/…*처럼 용도가 보이게요.'}
+      caption: 이름 짓기
+  - file: p02-1-flow-branch.png
+    kicker: 02-1 · 브랜치 순서
+    layout: flow
+    title: "*브랜치*를 따서 작업하는 순서"
+    subtitle: 연습용 폴더에서 실제로 한 순서
+    steps:
+      - { icon: "🌿", title: 만들기, desc: "*git switch -c*\n이름", color: violet, ex: "feature/intro" }
+      - { icon: "✏️", title: 고치기, desc: "파일을\n*수정*", color: amber, ex: "notes.txt" }
+      - { icon: "📝", title: 커밋, desc: "*git commit*\n-am 메시지", color: cyan, ex: "Edit line2" }
+      - { icon: "↩️", title: 돌아가기, desc: "*git switch*\nmain", color: emerald, ex: "main은 그대로" }
+    note: "*내 작업*은 브랜치 안에 안전하게 남습니다"
+  - file: p02-2-comic-pr.png
+    kicker: 02-2 · Pull Request
+    layout: comic
+    columns: 2
+    title: "올리고, 읽고, *합치기* — 4컷"
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: ⬆️ 🌿
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '브랜치를 먼저 *푸시*했어요.'}
+      caption: 푸시
+    - color: amber
+      scene: 🔀 📝
+      bubbles:
+      - {who: 🤖, side: right, text: '*Compare & pull request*로 PR을 열어요.'}
+      caption: PR 열기
+    - color: cyan
+      scene: 👀 💬
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*Files changed*에서 바뀐 줄을 읽어요.'}
+      caption: 검토
+    - color: emerald
+      scene: ✅ 🔀
+      bubbles:
+      - {who: 🤖, side: right, text: '이상 없으면 *Merge*로 합칩니다!'}
+      caption: 병합
+  - file: p02-2-flow-pr.png
+    kicker: 02-2 · PR 흐름
+    layout: flow
+    title: "*PR*은 이 순서로 흘러갑니다"
+    subtitle: 공식 문서의 웹 화면 순서
+    steps:
+      - { icon: "⬆️", title: 푸시, desc: "브랜치를\n*올리기*", color: violet, ex: "git push -u" }
+      - { icon: "🔀", title: PR 만들기, desc: "*제목·설명*\n적기", color: amber, ex: "Create PR" }
+      - { icon: "👀", title: 검토, desc: "*바뀐 줄*\n읽기", color: cyan, ex: "Files changed" }
+      - { icon: "✅", title: 병합, desc: "*Merge*\n누르기", color: emerald, ex: "main에 합침" }
+    note: "준비가 덜 됐으면 *초안(draft) PR*로 열 수 있습니다"
+  - file: p02-3-comic-conflict.png
+    kicker: 02-3 · 충돌
+    layout: comic
+    columns: 2
+    title: "같은 줄을 *두 곳*에서 고치면 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📄 ✏️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: 'main과 브랜치가 *같은 줄*을 고쳤어요.'}
+      caption: 같은 줄
+    - color: amber
+      scene: ⚠️ 🔀
+      bubbles:
+      - {who: 👩‍💼, side: right, text: 'Git이 *CONFLICT*라고 알려 줘요.'}
+      caption: 충돌 알림
+    - color: cyan
+      scene: 🧐 ✂️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*남길 내용*을 정하고 표시 줄을 지울게요.'}
+      caption: 직접 고르기
+    - color: emerald
+      scene: 📝 ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*add*하고 *commit*하면 해결이에요!'}
+      caption: 해결
+  - file: p02-3-cards-markers.png
+    kicker: 02-3 · 충돌 표시
+    layout: cards
+    columns: 3
+    title: "충돌 *표시 세 줄*을 읽는 법"
+    subtitle: 파일 안에 Git이 넣어 둔 표시
+    cards:
+      - { icon: "⬅️", title: "<<<<<<< HEAD", desc: "아래는 *지금 브랜치*\n(main)의 내용", ex: "line2 from main", color: violet }
+      - { icon: "➖", title: "=======", desc: "두 내용을\n*나누는 선*", ex: "구분선", color: amber }
+      - { icon: "➡️", title: ">>>>>>> 이름", desc: "위는 *합치려는 브랜치*\n의 내용", ex: "feature/intro", color: cyan }
+    note: "*표시 줄 세 가지를 모두 지우고* 남길 내용만 둡니다"
+  - file: p02-3-flow-resolve.png
+    kicker: 02-3 · 해결 순서
+    layout: flow
+    title: "충돌은 *이 순서*로 풉니다"
+    subtitle: 연습용 폴더에서 실제로 한 순서
+    steps:
+      - { icon: "🔎", title: 찾기, desc: "*표시 줄*이 있는\n곳 찾기", color: violet, ex: "git status" }
+      - { icon: "✂️", title: 고르기, desc: "*남길 내용*만\n두고 저장", color: amber, ex: "표시 줄 삭제" }
+      - { icon: "📥", title: 담기, desc: "*git add*\n파일", color: cyan, ex: "notes.txt" }
+      - { icon: "📝", title: 커밋, desc: "*git commit*\n으로 마무리", color: emerald, ex: "Resolve conflict" }
+    note: "겁나면 *git merge --abort*로 합치기 전으로 돌아갑니다"
+  - file: p02-4-comic-undo.png
+    kicker: 02-4 · 실수 되돌리기
+    layout: comic
+    columns: 2
+    title: "실수는 누구나, *되돌릴 길*이 있어요 — 4컷"
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 😱 📄
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '파일을 *잘못* 고쳤어요!'}
+      caption: 실수
+    - color: amber
+      scene: ↩️ ✅
+      bubbles:
+      - {who: 🤖, side: right, text: '커밋 전이면 *git restore*로 되돌려요.'}
+      caption: restore
+    - color: cyan
+      scene: 🔁 📝
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '이미 올렸다면 *git revert*로 취소 커밋!'}
+      caption: revert
+    - color: emerald
+      scene: 🔑 🚨
+      bubbles:
+      - {who: 🤖, side: right, text: '비밀을 올렸다면 *먼저 폐기*하세요.'}
+      caption: 비밀은 폐기 먼저
+  - file: p02-4-cards-undo.png
+    kicker: 02-4 · 상황별 선택
+    layout: cards
+    columns: 2
+    title: "상황별로 *가장 안전한* 방법"
+    subtitle: 되돌리기 전에 상황부터 확인합니다
+    cards:
+      - { icon: "📄", title: 커밋 전, desc: "*git restore* 파일\n되돌린 변경은 복구 어려움", ex: "주의: 복구 어려움", color: amber }
+      - { icon: "⬆️", title: 이미 푸시, desc: "*git revert*\n취소하는 새 커밋", ex: "기록은 남음", color: emerald }
+      - { icon: "🔀", title: 병합 도중, desc: "*git merge --abort*\n합치기 전으로", ex: "안전", color: cyan }
+      - { icon: "🔑", title: 비밀 노출, desc: "*폐기·교체*가 첫 단계", ex: "역사 정리는 그다음", color: pink }
+    note: "푸시한 뒤 *rebase로 역사를 바꾸는 것*은 비권장입니다"
