@@ -27,3 +27,8 @@
   - [05-1. 🟡 Codespaces: 설치 없이 브라우저에서 개발하기](pages/05-1-codespaces.md)
   - [05-2. 🟡 Pages: 정적 사이트 배포하기](pages/05-2-pages.md)
   - [05-3. 🟡 비용과 한도 확인하는 법](pages/05-3-cost.md)
+- [06. AI와 함께 쓰기](pages/06-ai.md)
+  - [06-1. 🟡 Copilot이 도와주는 일과 한계](pages/06-1-copilot.md)
+  - [06-2. 🟡 클로드로 커밋·PR 만들기: 말로 맡기고 직접 검토하기](pages/06-2-claude.md)
+  - [06-3. 🔴 AI가 만든 변경 확인하기: diff·테스트·리뷰](pages/06-3-verify.md)
+  - [06-4. 🔴 팀 규칙: 어디까지 맡기고 어디부터 사람이 할까](pages/06-4-rules.md)

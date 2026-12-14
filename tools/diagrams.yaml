@@ -867,3 +867,168 @@ diagrams:
       - { icon: "⏱️", title: 컴퓨팅 시간, desc: "codespace가 *켜져 있는*\n동안 집계", ex: "활성 시간", color: violet }
       - { icon: "💾", title: 저장 공간, desc: "codespace가 *존재하는*\n동안 집계", ex: "GB-월", color: amber }
     note: "숫자는 *바뀌므로* 공식 문서와 내 사용량 화면에서 확인합니다"
+  # ───────────── 06부 ─────────────
+  - file: p06-1-comic-copilot.png
+    kicker: 06-1 · Copilot
+    layout: comic
+    columns: 2
+    title: "AI는 *제안*, 결정은 *사람* — 4컷"
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: ⌨️ 💡
+      bubbles:
+      - {who: 🤖, side: right, text: '코드를 *제안*해 드릴게요.'}
+      caption: 제안
+    - color: amber
+      scene: 👀 🤔
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*맞는지* 읽어 보고 정할게요.'}
+      caption: 검토
+    - color: cyan
+      scene: 🎯 🔀
+      bubbles:
+      - {who: 🤖, side: right, text: '이슈를 맡기면 *PR*로 돌려드려요.'}
+      caption: 에이전트
+    - color: emerald
+      scene: ✅ 🙋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*승인*은 제가 합니다!'}
+      caption: 책임은 사람
+  - file: p06-1-cards-kinds.png
+    kicker: 06-1 · Copilot 네 갈래
+    layout: cards
+    columns: 2
+    title: "Copilot의 *네 갈래*"
+    subtitle: 공식 문서의 분류를 요약했습니다
+    cards:
+      - { icon: "💡", title: 보조, desc: "코드 *제안*·질문 답변\n내가 검토하고 적용", ex: "Assistive", color: violet }
+      - { icon: "🤖", title: 에이전트, desc: "목표를 말하면\n*여러 단계*를 진행", ex: "Agentic", color: amber }
+      - { icon: "🧭", title: 맞춤 설정, desc: "*지침·프롬프트*로\n내 프로젝트에 맞춤", ex: "Customizations", color: cyan }
+      - { icon: "🔌", title: 외부 AI 도구, desc: "다른 *에이전트·모델·MCP*와\n함께 동작", ex: "External", color: emerald }
+    note: "검토와 승인의 *책임은 사용자*에게 있습니다"
+  - file: p06-2-comic-claude.png
+    kicker: 06-2 · 클로드로 커밋·PR
+    layout: comic
+    columns: 2
+    title: "말로 *맡기고*, 직접 *확인* — 4컷"
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 💬 🌿
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*새 브랜치*에서 README를 고쳐 줘.'}
+      caption: 브랜치에서
+    - color: amber
+      scene: 🔍 📝
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*diff*는 내가 직접 읽어 볼게.'}
+      caption: 직접 확인
+    - color: cyan
+      scene: 🔀 🤖
+      bubbles:
+      - {who: 🤖, side: right, text: '이상 없으면 *커밋*하고 *PR*을 열게요.'}
+      caption: PR로
+    - color: emerald
+      scene: ✅ 🙋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*병합*은 내가 눌러요!'}
+      caption: 병합은 사람
+  - file: p06-2-flow-delegate.png
+    kicker: 06-2 · 맡기는 흐름
+    layout: flow
+    title: "*맡기는 흐름*은 이렇게"
+    subtitle: 브랜치 → 확인 → PR → 병합
+    steps:
+      - { icon: "🌿", title: 브랜치, desc: "*새 브랜치*에서\n작업", color: violet, ex: "draft/…" }
+      - { icon: "🤖", title: 맡기기, desc: "*말로* 요청\n(구체적으로)", color: amber, ex: "한 번에 한 가지" }
+      - { icon: "🔍", title: 확인, desc: "*diff·테스트*\n직접 확인", color: cyan, ex: "git diff" }
+      - { icon: "🔀", title: PR, desc: "*PR*로\n제출", color: pink, ex: "Files changed" }
+      - { icon: "✅", title: 병합, desc: "*사람이*\n병합", color: emerald, ex: "Merge" }
+    note: "비밀·병합·삭제는 *사람이 직접* 합니다"
+  - file: p06-3-comic-verify.png
+    kicker: 06-3 · 변경 확인하기
+    layout: comic
+    columns: 2
+    title: "믿지 말고 *확인*하기 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🤖 ✏️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: 'AI가 *코드를 고쳤어요*.'}
+      caption: 변경 완료
+    - color: amber
+      scene: 📄 🔎
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '먼저 *git diff*로 바뀐 줄을 봐요.'}
+      caption: diff
+    - color: cyan
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*테스트*도 다시 돌렸더니 통과예요!'}
+      caption: 테스트
+    - color: emerald
+      scene: 🙋 👍
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '마지막 *승인*은 사람이 해요.'}
+      caption: 승인
+  - file: p06-3-flow-verify.png
+    kicker: 06-3 · 확인 순서
+    layout: flow
+    title: "*확인 세 단계*"
+    subtitle: diff → 테스트 → 승인
+    steps:
+      - { icon: "📄", title: diff, desc: "*무엇이 바뀌었나*\n범위 확인", color: violet, ex: "git diff --stat" }
+      - { icon: "🧪", title: 테스트, desc: "*돌려 보고*\n동작 확인", color: amber, ex: "unittest" }
+      - { icon: "🙋", title: 승인, desc: "*사람이 읽고*\n승인", color: emerald, ex: "리뷰·병합" }
+    note: "테스트가 *다루지 않는 부분*은 확인되지 않습니다"
+  - file: p06-3-cards-check.png
+    kicker: 06-3 · diff에서 볼 것
+    layout: cards
+    columns: 3
+    title: "diff에서 *볼 것* 셋"
+    subtitle: 이 책의 확인 습관
+    cards:
+      - { icon: "📏", title: 범위, desc: "*요청한 일*만\n바뀌었나", ex: "파일 수·줄 수", color: violet }
+      - { icon: "🔑", title: 비밀, desc: "*키·토큰*이\n들어가지 않았나", ex: "가짜 값도 확인", color: pink }
+      - { icon: "🧪", title: 동작, desc: "*테스트*가\n통과하나", ex: "OK 표시", color: emerald }
+    note: "하나라도 *이상하면* 되돌리고 다시 요청합니다"
+  - file: p06-4-comic-rules.png
+    kicker: 06-4 · 팀 규칙
+    layout: comic
+    columns: 2
+    title: "맡길 일과 *사람의 일* — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📋 🤖
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: 'AI에게 *어디까지* 맡길까요?'}
+      caption: 질문
+    - color: amber
+      scene: 📝 📌
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*규칙*을 지침 파일에 적어 둬요.'}
+      caption: 지침 파일
+    - color: cyan
+      scene: 🛡️ 🌿
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '중요한 건 *보호 규칙*으로 막고요.'}
+      caption: 시스템으로
+    - color: emerald
+      scene: 🙋 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '병합과 삭제는 *제가 직접*!'}
+      caption: 사람의 일
+  - file: p06-4-cards-split.png
+    kicker: 06-4 · 맡길 일 vs 사람의 일
+    layout: cards
+    columns: 3
+    title: "*어디까지* 맡길까"
+    subtitle: 이 책의 권장 (공식 규정이 아닙니다)
+    cards:
+      - { icon: "✅", title: 맡기기 좋음, desc: "*오탈자·초안·테스트*\n작은 리팩터링", ex: "브랜치+PR", color: emerald }
+      - { icon: "⚠️", title: 조심, desc: "*설정·의존성*\n업데이트", ex: "diff·테스트 확인", color: amber }
+      - { icon: "🙋", title: 사람이 직접, desc: "*병합·삭제·강제 푸시*\n비밀·결제", ex: "규칙에 적기", color: pink }
+    note: "*시스템으로 막을 수 있는 것*은 보호 규칙으로 막습니다"
