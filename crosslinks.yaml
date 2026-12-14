@@ -1,6 +1,42 @@
-# 시리즈 교차 링크 — 이 파일을 고치고 python generate.py 실행
-# 이 책에는 아직 교차 링크가 없습니다. 다른 책으로 가는 링크가 필요하면 아래 형식으로 추가합니다.
-#   pages:
-#     03-1-first-setup:
-#       - to: [{ book: ai, id: 496195, chapter: '05', why: 이유 }]
-pages: {}
+# 시리즈 교차 링크 — 이 파일을 고치고 python generate.py (또는 python tools/crosslinks.py) 실행
+# 페이지별로 '📚 시리즈 함께 보기' 상자를 만듭니다. 제목·장 번호는 위키독스 목차에서 자동으로 가져옵니다.
+#   book: ai | pseudonym | quant | ontology
+#   id:   위키독스 페이지 번호 (책 첫 페이지로 보내려면 id 를 빼거나 책 번호를 적음)
+#   chapter: 대상 페이지가 사라졌을 때 대신 보낼 장 번호 (예: "05")
+#   why:  독자에게 보여 줄 한 줄 설명
+# 이 책(깃허브 사용법)은 아직 위키독스 책 번호가 없어서, 다른 책에서 이 책으로 오는 링크는 연결 후에 추가합니다.
+pages:
+  04-3-recipes:
+  - to:
+    - book: ai
+      id: 496536
+      chapter: '07'
+      why: 반복 업무를 자동화하기 전에 무엇을 정해 둘지
+  06-1-copilot:
+  - to:
+    - book: ai
+      id: 496527
+      chapter: '04'
+      why: AI에게 코드·스크립트를 부탁하는 질문 요령
+  06-2-claude:
+  - to:
+    - book: ai
+      id: 496534
+      chapter: '07'
+      why: AI 에이전트가 무엇이고 어디까지 맡길 수 있는지
+    - book: ai
+      id: 496535
+      chapter: '07'
+      why: AI가 외부 도구와 연결되는 표준 방식
+  06-3-verify:
+  - to:
+    - book: ai
+      id: 496540
+      chapter: '08'
+      why: AI 결과를 믿기 전에 확인할 항목
+  07-2-secrets-check:
+  - to:
+    - book: ai
+      id: 496538
+      chapter: '08'
+      why: AI에게 넣으면 안 되는 개인정보·기밀 정보

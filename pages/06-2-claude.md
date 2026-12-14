@@ -72,6 +72,15 @@ Merge pull request #5 from mskim-king/draft/ch05
 
 - 만든 변경을 확인합니다: [06-3. AI가 만든 변경 확인하기](06-3-verify.md)
 
+<!-- crosslinks:start -->
+[[TIP("📚 시리즈 함께 보기")]]
+
+- 『AI 300% 활용법』 [07-1. AI 에이전트란](https://wikidocs.net/496534) — AI 에이전트가 무엇이고 어디까지 맡길 수 있는지
+- 『AI 300% 활용법』 [07-2. MCP: AI와 도구를 잇는 표준](https://wikidocs.net/496535) — AI가 외부 도구와 연결되는 표준 방식
+
+[[/TIP]]
+<!-- crosslinks:end -->
+
 ## 근거·출처
 
 | 구분 | 출처 | 위치(URL) | 비고 |

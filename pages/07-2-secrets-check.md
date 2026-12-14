@@ -81,6 +81,14 @@ grep -rEIl "ghp_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{20,}|BEGIN (RSA
 
 - 누가 무엇을 할 수 있는지: [07-3. 권한과 접근 관리](07-3-access.md)
 
+<!-- crosslinks:start -->
+[[TIP("📚 시리즈 함께 보기")]]
+
+- 『AI 300% 활용법』 [08-1. 개인정보와 기밀 정보 지키기](https://wikidocs.net/496538) — AI에게 넣으면 안 되는 개인정보·기밀 정보
+
+[[/TIP]]
+<!-- crosslinks:end -->
+
 ## 근거·출처
 
 | 구분 | 출처 | 위치(URL) | 비고 |
