@@ -1340,3 +1340,189 @@ diagrams:
       - { icon: "📡", title: 보내는 데이터, desc: "*내 키·파일*을\n어디로 보내나", ex: "네트워크 코드", color: pink }
       - { icon: "📦", title: 격리, desc: "*문제가 생겨도*\n피해가 작게", ex: "컨테이너·가짜 키", color: emerald }
     note: "*의심스러우면 쓰지 않는 것*이 가장 안전합니다"
+  # ───────────── 09부·부록 ─────────────
+  - file: p09-1-comic-updates.png
+    kicker: 09-1 · 업데이트 노트
+    layout: comic
+    columns: 2
+    title: "바뀌는 것은 *날짜*와 함께 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🔄 😵
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '깃허브가 *자주 바뀐다*던데요?'}
+      caption: 잦은 변화
+    - color: amber
+      scene: 📰 📅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*Changelog*를 한 달에 한 번 훑어봐요.'}
+      caption: 정기 확인
+    - color: cyan
+      scene: 🎯 📖
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '내게 *관련된 분야*만 원문을 읽어요.'}
+      caption: 필요한 것만
+    - color: emerald
+      scene: ✅ 📌
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '책과 다르면 *공식 문서*를 따를게요!'}
+      caption: 공식 우선
+  - file: p09-1-cards-areas.png
+    kicker: 09-1 · 분야별 변화
+    layout: cards
+    columns: 3
+    title: "최근 변화가 *있던 분야*"
+    subtitle: 2026-12-14 Changelog 제목 기준 (세부 내용은 미확인)
+    cards:
+      - { icon: "📋", title: 이슈·프로젝트, desc: "이슈 아티팩트 GA\n*상태·보드* 개선", ex: "03-1", color: violet }
+      - { icon: "⚙️", title: Actions 보안, desc: "*pull_request_target*\n시행 시작", ex: "04부", color: amber }
+      - { icon: "🔒", title: 비밀·의존성, desc: "*로그 시크릿 스캐닝*\nDependabot 변경", ex: "07부", color: pink }
+      - { icon: "🤖", title: Copilot, desc: "코드 리뷰에\n*의존성·라이선스 점검*", ex: "06-1", color: cyan }
+      - { icon: "🖥️", title: 클라이언트, desc: "*GitHub Desktop 4.0*\n계정별 커밋", ex: "01-3", color: emerald }
+      - { icon: "🧬", title: Git 형식, desc: "*SHA-256* 저장소\n공개 미리보기", ex: "01-1", color: indigo }
+    note: "제목만 읽었습니다. *세부 내용은 원문*에서 확인하세요"
+  - file: p90-1-comic-cheat.png
+    kicker: 부록 A · 치트시트
+    layout: comic
+    columns: 2
+    title: "한 장으로 *찾기* — 4컷"
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🤔 ⌨️
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '명령이 *기억 안 나요*.'}
+      caption: 기억 안 남
+    - color: amber
+      scene: 📋 🔎
+      bubbles:
+      - {who: 🤖, side: right, text: '*치트시트*에서 목적별로 찾으세요.'}
+      caption: 목적별 찾기
+    - color: cyan
+      scene: ✅ 📖
+      bubbles:
+      - {who: 🤖, side: right, text: '*✅*는 실행해 본 것, *📖*는 문서에서 옮긴 것!'}
+      caption: 표시 읽기
+    - color: emerald
+      scene: 🧪 📦
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '연습용 폴더에서 *먼저* 해 볼게요.'}
+      caption: 연습부터
+  - file: p90-1-cards-groups.png
+    kicker: 부록 A · 명령 묶음
+    layout: cards
+    columns: 2
+    title: "명령은 *네 묶음*으로 기억해요"
+    subtitle: 하루의 흐름과 협업의 흐름
+    cards:
+      - { icon: "🏁", title: 시작·설정, desc: "*버전·이름·로그인*\n원격 연결", ex: "git config · gh auth", color: violet }
+      - { icon: "📥", title: 기록·올리기, desc: "*status·add·commit*\n·push", ex: "01-4", color: amber }
+      - { icon: "🌿", title: 브랜치·병합, desc: "*switch·merge*\n충돌 해결", ex: "02부", color: cyan }
+      - { icon: "↩️", title: 되돌리기, desc: "*restore·revert*\nmerge --abort", ex: "02-4", color: emerald }
+    note: "*✅는 실행*, *📖는 문서에서 옮김*"
+  - file: p90-2-comic-stuck.png
+    kicker: 부록 B · 막힘 사전
+    layout: comic
+    columns: 2
+    title: "증상에서 *원인*으로 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: ❌ 😰
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*오류*가 떴는데 무슨 뜻이죠?'}
+      caption: 오류
+    - color: amber
+      scene: 📖 🔎
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*문구 전체*를 읽고 사전에서 찾아요.'}
+      caption: 사전 찾기
+    - color: cyan
+      scene: 🛠️ ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*원인과 해결*을 차례로 따라 해요.'}
+      caption: 해결
+    - color: emerald
+      scene: 📝 🙋
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '없으면 *공식 문서*를 검색할게요!'}
+      caption: 없으면 검색
+  - file: p90-2-flow-read.png
+    kicker: 부록 B · 오류 읽는 순서
+    layout: flow
+    title: "오류는 *이 순서*로 읽어요"
+    subtitle: 당황하지 말고 한 단계씩
+    steps:
+      - { icon: "📋", title: 전체 읽기, desc: "*마지막 줄만*이\n아니라 전체", color: violet, ex: "문구 복사" }
+      - { icon: "📖", title: 사전 찾기, desc: "*문구*로\n표에서 찾기", color: amber, ex: "90-2" }
+      - { icon: "🔎", title: 문서 검색, desc: "없으면 *공식 문서*\n검색", color: cyan, ex: "docs.github.com" }
+      - { icon: "↩️", title: 되돌리기, desc: "*변경 전*으로\n돌아가는 길 확인", color: emerald, ex: "02-4" }
+    note: "*비밀을 올렸다면* 폐기·교체가 먼저입니다"
+  - file: p90-3-comic-templates.png
+    kicker: 부록 C · 시작 템플릿
+    layout: comic
+    columns: 2
+    title: "틀을 *복사해* 시작 — 4컷"
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🆕 📁
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '새 저장소에 *뭘 넣죠*?'}
+      caption: 새 저장소
+    - color: amber
+      scene: 📄 🙈
+      bubbles:
+      - {who: 🤖, side: right, text: '*.gitignore*와 README부터요.'}
+      caption: 기본 파일
+    - color: cyan
+      scene: ⚙️ 🔄
+      bubbles:
+      - {who: 🤖, side: right, text: '워크플로와 *dependabot.yml*도 있어요.'}
+      caption: 자동화
+    - color: emerald
+      scene: ✏️ 🔒
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '내용은 *내 프로젝트에 맞게* 고칠게요!'}
+      caption: 고쳐 쓰기
+  - file: p90-3-cards-templates.png
+    kicker: 부록 C · 틀 다섯 가지
+    layout: cards
+    columns: 3
+    title: "시작 *틀 다섯 가지*"
+    subtitle: 복사해서 내 프로젝트에 맞게 고칩니다
+    cards:
+      - { icon: "🙈", title: .gitignore, desc: "*비밀·개인 설정*이\n안 올라가게", ex: ".env", color: pink }
+      - { icon: "📄", title: README.md, desc: "프로젝트 *소개*와\n시작 방법", ex: "03-4", color: violet }
+      - { icon: "⚙️", title: 워크플로, desc: "푸시하면\n*자동 실행*", ex: "hello.yml", color: amber }
+      - { icon: "🔄", title: dependabot.yml, desc: "*버전 업데이트*\n자동 PR", ex: "07-1", color: cyan }
+      - { icon: "🤝", title: CONTRIBUTING.md, desc: "*기여 방법*\n안내", ex: "03-4", color: emerald }
+    note: "워크플로·dependabot은 *구문만 확인*했습니다"
+  - file: p90-4-comic-glossary.png
+    kicker: 부록 D · 용어집
+    layout: comic
+    columns: 2
+    title: "낯선 낱말 *찾아보기* — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🔤 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*upstream*이 뭐였죠?'}
+      caption: 낯선 낱말
+    - color: amber
+      scene: 📖 🔎
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*용어집*에서 찾아봐요.'}
+      caption: 용어집
+    - color: cyan
+      scene: 🍴 ☁️
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*포크의 원본* 저장소를 말해요.'}
+      caption: 뜻 확인
+    - color: emerald
+      scene: 🔗 📄
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '*본문 페이지*로 가서 예도 볼게요!'}
+      caption: 본문으로
