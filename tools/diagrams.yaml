@@ -753,3 +753,117 @@ diagrams:
       - { icon: "🔑", title: 최소 권한, desc: "*GITHUB_TOKEN* 기본은\n읽기만", ex: "필요할 때만 확대", color: cyan }
       - { icon: "🔄", title: 노출되면, desc: "*로그 삭제*하고\n시크릿 교체", ex: "rotate", color: emerald }
     note: "자동으로 *가려지는 것이 보장되지는* 않습니다"
+  # ───────────── 05부 ─────────────
+  - file: p05-1-comic-codespaces.png
+    kicker: 05-1 · Codespaces
+    layout: comic
+    columns: 2
+    title: "설치 없이 *브라우저*에서 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 💻 😓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '이 컴퓨터엔 *개발 도구*가 없어요.'}
+      caption: 도구가 없음
+    - color: amber
+      scene: ☁️ 🌐
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*Codespaces*는 브라우저에서 바로 열려요.'}
+      caption: Codespaces
+    - color: cyan
+      scene: 🐳 🐧
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*Linux 컨테이너* 안에서 돌아가요.'}
+      caption: Linux 환경
+    - color: emerald
+      scene: ⏸️ 🧹
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '안 쓸 땐 *멈추고 정리*할게요!'}
+      caption: 멈추기·정리
+  - file: p05-1-cards-why.png
+    kicker: 05-1 · Codespaces의 장점
+    layout: cards
+    columns: 3
+    title: "Codespaces의 *장점 셋*"
+    subtitle: 공식 문서의 설명을 요약했습니다
+    cards:
+      - { icon: "🚀", title: 설치 없이 시작, desc: "템플릿이나 *브랜치*에서\n바로 만들기", ex: "브라우저에서 열기", color: violet }
+      - { icon: "🧬", title: 같은 환경, desc: "*설정 파일*을 저장소에 두면\n누구나 같은 환경", ex: "dev container", color: amber }
+      - { icon: "🔌", title: 어디서나, desc: "*브라우저·VS Code*\n·GitHub CLI", ex: "접속 방법 셋", color: cyan }
+    note: "만든 뒤 *멈추거나 삭제*하는 습관이 비용을 지킵니다"
+  - file: p05-2-comic-pages.png
+    kicker: 05-2 · Pages
+    layout: comic
+    columns: 2
+    title: "저장소가 *웹사이트*가 되는 순간 — 4컷"
+    subtitle: 도윤과 AI 도우미 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 📄 🌐
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: 'HTML 파일을 *웹에 올리고* 싶어요.'}
+      caption: 목표
+    - color: amber
+      scene: ⚙️ 📂
+      bubbles:
+      - {who: 🤖, side: right, text: '*Pages 설정*에서 게시 소스를 골라요.'}
+      caption: 게시 소스
+    - color: cyan
+      scene: ⏳ 🔗
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '반영에는 *조금 걸릴* 수 있대요.'}
+      caption: 기다림
+    - color: emerald
+      scene: 🔒 ⚠️
+      bubbles:
+      - {who: 🤖, side: right, text: '*비공개 저장소*여도 사이트는 공개될 수 있어요.'}
+      caption: 공개 주의
+  - file: p05-2-flow-pages.png
+    kicker: 05-2 · Pages 만드는 순서
+    layout: flow
+    title: "*Pages*는 이 순서로 만듭니다"
+    subtitle: 공식 문서의 순서를 줄였습니다
+    steps:
+      - { icon: "📁", title: 저장소, desc: "*저장소*를\n고르기", color: violet, ex: "my-site" }
+      - { icon: "🧭", title: 게시 소스, desc: "*브랜치·폴더*\n또는 Actions", color: amber, ex: "main / root" }
+      - { icon: "📄", title: 시작 파일, desc: "*index.html*을\n맨 위에", color: cyan, ex: "index.html" }
+      - { icon: "🔗", title: 접속, desc: "*Visit site*로\n확인", color: emerald, ex: "계정.github.io" }
+    note: "반영까지 *최대 10분*이 걸릴 수 있습니다"
+  - file: p05-3-comic-cost.png
+    kicker: 05-3 · 비용과 한도
+    layout: comic
+    columns: 2
+    title: "쓴 만큼만, *확인*은 습관으로 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 💸 😨
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '요금이 *얼마나* 나올까요?'}
+      caption: 걱정
+    - color: amber
+      scene: 📊 🔎
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '숫자는 바뀌니 *공식 문서*와 사용량 화면을 봐요.'}
+      caption: 직접 확인
+    - color: cyan
+      scene: 🔔 🎯
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*예산과 알림*을 설정해 두면 안심이에요.'}
+      caption: 예산·알림
+    - color: emerald
+      scene: ⏸️ 🧹
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '안 쓰는 건 *멈추고 지울게요*!'}
+      caption: 정리
+  - file: p05-3-cards-meter.png
+    kicker: 05-3 · 요금이 생기는 두 가지
+    layout: cards
+    columns: 2
+    title: "Codespaces *요금*이 생기는 곳"
+    subtitle: 공식 청구 문서의 설명을 요약했습니다
+    cards:
+      - { icon: "⏱️", title: 컴퓨팅 시간, desc: "codespace가 *켜져 있는*\n동안 집계", ex: "활성 시간", color: violet }
+      - { icon: "💾", title: 저장 공간, desc: "codespace가 *존재하는*\n동안 집계", ex: "GB-월", color: amber }
+    note: "숫자는 *바뀌므로* 공식 문서와 내 사용량 화면에서 확인합니다"
