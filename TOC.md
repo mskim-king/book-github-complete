@@ -44,6 +44,7 @@
 - [09. 최신 동향](pages/09-trends.md)
   - [09-1. 기능·요금·한도·인기 저장소 업데이트 노트](pages/09-1-updates.md)
   - [09-2. 요즘 인기 있는 깃허브 기능: 간략 소개와 활용 (발췌일 2026-12-15)](pages/09-2-popular.md)
+  - [09-3. 목적별 꼭 필요한 깃허브 정보: 바이브코딩·개인·팀·자동화·보안](pages/09-3-purpose.md)
 - [90. 부록](pages/90-appendix.md)
   - [90-1. A. 치트시트: Git 명령·GitHub 화면·요청 틀](pages/90-1-cheatsheet.md)
   - [90-2. B. 막힘 사전: 증상·오류 → 원인 → 해결](pages/90-2-stuck-dict.md)

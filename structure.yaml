@@ -107,6 +107,7 @@ chapters:
     pages:
       - { slug: updates, title: "기능·요금·한도·인기 저장소 업데이트 노트", tags: [동향] }
       - { slug: popular, title: "요즘 인기 있는 깃허브 기능: 간략 소개와 활용 (발췌일 2026-12-15)", tags: [동향, 기능, 활용] }
+      - { slug: purpose, title: "목적별 꼭 필요한 깃허브 정보: 바이브코딩·개인·팀·자동화·보안", tags: [활용, 바이브코딩] }
 
   - id: "90"
     slug: appendix
