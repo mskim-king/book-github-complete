@@ -106,6 +106,7 @@ chapters:
     summary: 빠르게 바뀌는 GitHub 기능·요금·한도·인기 저장소 변화를 직접 확인한 것만 날짜와 함께 기록합니다.
     pages:
       - { slug: updates, title: "기능·요금·한도·인기 저장소 업데이트 노트", tags: [동향] }
+      - { slug: popular, title: "요즘 인기 있는 깃허브 기능: 간략 소개와 활용 (발췌일 2026-12-15)", tags: [동향, 기능, 활용] }
 
   - id: "90"
     slug: appendix
