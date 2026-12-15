@@ -1526,3 +1526,47 @@ diagrams:
       bubbles:
       - {who: 🧑‍💻, side: left, text: '*본문 페이지*로 가서 예도 볼게요!'}
       caption: 본문으로
+  # ---- 09-2 요즘 인기 기능 ----
+  - file: p09-2-comic-popular.png
+    kicker: 09-2 · 인기 기능
+    layout: comic
+    columns: 2
+    title: "요즘 *뜨는 기능*은? — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🔥 ❓
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '요즘 깃허브에서 *뭐가 뜨나요*?'}
+      caption: 궁금증
+    - color: amber
+      scene: 📰 📅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*공식 발표*를 날짜와 함께 봐요.'}
+      caption: 발췌일 기준
+    - color: cyan
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*연습용 저장소*에서 먼저 써 봐요.'}
+      caption: 먼저 연습
+    - color: emerald
+      scene: 🔁 📖
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: '쓰기 전에 *원문을 다시* 볼게요!'}
+      caption: 재확인
+  - file: p09-2-cards-features.png
+    kicker: 09-2 · 여덟 가지 기능
+    layout: cards
+    columns: 3
+    title: "요즘 주목받는 *여덟 가지* (2026-12-15)"
+    subtitle: 공식 발표에서 사용 증가가 확인되는 기능
+    cards:
+      - { icon: "⚙️", title: Actions, desc: "푸시하면\n*자동 실행*", ex: "04부", color: amber }
+      - { icon: "🔄", title: Dependabot, desc: "의존성 *자동 PR*", ex: "07-1", color: cyan }
+      - { icon: "🤖", title: 에이전트 PR, desc: "만든 PR도\n*사람이 검토*", ex: "06-3", color: violet }
+      - { icon: "🔍", title: Copilot 리뷰, desc: "리뷰어를\n*한 명 더*", ex: "06-1", color: pink }
+      - { icon: "🔐", title: 푸시 보호, desc: "비밀이 올라가기\n*전에 차단*", ex: "07-2", color: emerald }
+      - { icon: "🥞", title: 스택형 PR, desc: "큰 변경을\n*쪼개 쌓기*", ex: "02-2", color: amber }
+      - { icon: "📎", title: 이슈 아티팩트, desc: "결과물을\n*이슈에 첨부*", ex: "03-1", color: cyan }
+      - { icon: "📜", title: 에이전트 설정, desc: "AI에게\n*규칙 알리기*", ex: "06-4", color: violet }
+    note: "숫자는 GitHub 자체 집계 — *발췌일 2026-12-15*"
