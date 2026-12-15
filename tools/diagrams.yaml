@@ -1570,3 +1570,44 @@ diagrams:
       - { icon: "📎", title: 이슈 아티팩트, desc: "결과물을\n*이슈에 첨부*", ex: "03-1", color: cyan }
       - { icon: "📜", title: 에이전트 설정, desc: "AI에게\n*규칙 알리기*", ex: "06-4", color: violet }
     note: "숫자는 GitHub 자체 집계 — *발췌일 2026-12-15*"
+  # ---- 09-3 목적별 ----
+  - file: p09-3-comic-purpose.png
+    kicker: 09-3 · 목적별 길잡이
+    layout: comic
+    columns: 2
+    title: "목적에 따라 *먼저 챙길 것*이 달라요 — 4컷"
+    subtitle: 도윤과 서연 선배 (가상의 장면)
+    panels:
+    - color: violet
+      scene: 🤖 💬
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: 'AI로 만들 땐 *뭘 먼저* 해요?'}
+      caption: 바이브코딩
+    - color: amber
+      scene: 📁 🙈
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*저장소*와 *.gitignore*부터요.'}
+      caption: 되돌릴 곳
+    - color: cyan
+      scene: 🌿 🔀
+      bubbles:
+      - {who: 👩‍💼, side: right, text: '*브랜치*에서 만들고 *PR*로 합쳐요.'}
+      caption: 안전하게
+    - color: emerald
+      scene: 👀 ✅
+      bubbles:
+      - {who: 🧑‍💻, side: left, text: 'AI 코드도 *읽고 테스트*할게요!'}
+      caption: 직접 확인
+  - file: p09-3-cards-purpose.png
+    kicker: 09-3 · 다섯 가지 목적
+    layout: cards
+    columns: 3
+    title: "목적별 *먼저 챙길 것* (2026-12-15)"
+    subtitle: 이 책의 내용을 목적별로 다시 묶었습니다
+    cards:
+      - { icon: "🤖", title: 바이브코딩, desc: "*저장소·커밋*으로\n되돌릴 곳", ex: "06부", color: violet }
+      - { icon: "🧑‍💻", title: 혼자 만들기, desc: "*README·이슈*로\n정리", ex: "03부", color: amber }
+      - { icon: "👥", title: 팀 협업, desc: "*브랜치 보호*와\n리뷰", ex: "03-3", color: cyan }
+      - { icon: "⚙️", title: 자동화·배포, desc: "*테스트부터*\n자동 실행", ex: "04부", color: pink }
+      - { icon: "🔐", title: 보안, desc: "*푸시 보호*와\n재발급", ex: "07-2", color: emerald }
+    note: "순위가 아니라 *이 책의 정리*입니다"
