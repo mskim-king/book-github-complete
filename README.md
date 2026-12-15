@@ -29,6 +29,17 @@ Git과 GitHub의 차이부터 저장소·브랜치·Pull Request 기본기, 이�
 | 09. 최신 동향 | 빠르게 바뀌는 GitHub 기능·요금·한도·인기 저장소 변화를 직접 확인한 것만 날짜와 함께 기록합니다. |
 | 90. 부록 | 다시 찾아오는 곳. 치트시트, 막힘 사전, 시작 템플릿, 용어집을 모았습니다. |
 
+## 「AI 시대 데이터 실무 7부작」 시리즈
+
+시리즈 전체 소개: [AI 시대 데이터 실무 7부작](https://wikidocs.net/wiki/9013/)
+
+- [AI 300% 활용법](https://wikidocs.net/book/22293)
+- [가명정보 A to Z](https://wikidocs.net/book/22299)
+- [파이썬으로 시작하는 실전 퀀트 투자](https://wikidocs.net/book/22336)
+- [LLM × 온톨로지 무엇을 해야할까?](https://wikidocs.net/book/22298)
+- [영화 속 AI 비서, 내 컴퓨터에 들이기](https://wikidocs.net/book/22536)
+- [말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드](https://wikidocs.net/book/22595)
+
 ## 저자
 
 저자명
